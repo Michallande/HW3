@@ -13,7 +13,7 @@ public class Polynomial {
 private double[] coefficients;
 
 public Polynomial() {
-		his.coefficients = new double[] { 0.0 };
+	this.coefficients = new double[] { 0.0 };
 }
 
 public Polynomial(double[] coefficients) {
@@ -55,7 +55,7 @@ public double getCoefficient(int n) {
 			this.coefficients = newCoefficients;
 		}
 	}
-	}
+
 
 	/*
 	 * Adds the given polynomial to this polynomial, and returns the sum as a new polynomial.
@@ -118,3 +118,4 @@ public double getCoefficient(int n) {
 		return firstDeriv.computePolynomial(x) == 0.0 && secondDeriv.computePolynomial(x) != 0.0;
 	}
 }
+
